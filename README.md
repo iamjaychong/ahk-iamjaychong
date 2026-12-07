@@ -15,3 +15,5 @@ ADDED: Right Windows Key = "Properties Key"
 
 v0.1
 ADDED: Right Alt Key = "Properties Key"
+
+[Set up scheduled Windows sync](SYNC_SETUP.md).
